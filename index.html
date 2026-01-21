@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Bloom Valley Nursery - Home</title>
+    <link href="images/favicon.ico" rel="icon" type="image/x-icon"/>
+    <link href="https://fonts.googleapis.com" rel="preconnect"/>
+    <link crossorigin href="https://fonts.gstatic.com" rel="preconnect"/>
+    <link
+            href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;700&display=swap"
+            rel="stylesheet"
+    />
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1" name="viewport"/>
+    <link href="styles.css" rel="stylesheet"/>
+    <script crossorigin="anonymous" src="https://kit.fontawesome.com/ffa933ebc5.js"></script>
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+<nav>
+    <ul aria-hidden="true" class="sidebar">
+        <li>
+            <button aria-label="close menu" onclick="hideSidebar()" type="button">
+                <i class="fa-solid fa-x"></i>
+            </button>
+        </li>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="plants.html">Plants</a></li>
+        <li><a href="tools.html">Tools</a></li>
+        <li><a href="sale.html">Sale</a></li>
+        <li><a href="about.html">About</a></li>
+    </ul>
+    <ul>
+        <li>
+            <a href="index.html"
+            ><img
+                    alt="Bloom Valley Nursery logo"
+                    id="logo"
+                    src="images/logo.png"
+                    width="45px"
+            /></a>
+        </li>
+        <li class="hideOnMobile"><a href="plants.html">Plants</a></li>
+        <li class="hideOnMobile"><a href="tools.html">Tools</a></li>
+        <li class="hideOnMobile"><a href="sale.html">Sale</a></li>
+        <li class="hideOnMobile"><a href="about.html">About</a></li>
+        <li class="menu-button">
+            <button aria-label="open menu" onclick="showSidebar()" type="button">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </li>
+    </ul>
+</nav>
+
+<main>
+    <section class="hero">
+        <div>
+            <img class="hero-image" alt="Potting soil" src="images/potting_soil.png"/>
+        </div>
+        <div class="hero-text">
+            <h1>Bloom Valley Nursery</h1>
+            <h5>A small nursery in the heart of Bloom Valley, California.</h5>
+        </div>
+    </section>
+
+    <h2 class="section-title">Sale</h2>
+    <section class="sale-index">
+        <div class="sale-item">
+            <img class="sale-image" alt="Aloe plant" src="images/aloe_plant.png"/>
+            <h3 class="sale-text"><span class="sale-color">$4.97</span> Aloe Vera</h3>
+        </div>
+        <div class="sale-item">
+            <img class="sale-image" alt="Bird house" src="images/bird_house.png"/>
+            <h3 class="sale-text"><span class="sale-color">$9.97</span> Bird House</h3>
+        </div>
+        <div class="sale-item">
+            <img class="sale-image" alt="Spider plant" src="images/spider_plant.png"/>
+            <h3 class="sale-text"><span class="sale-color">$14.97</span> Spider Plant</h3>
+        </div>
+        <div class="sale-item">
+            <img class="sale-image" alt="String of pearls" src="images/string_of_pearls.png"/>
+            <h3 class="sale-text"><span class="sale-color">$11.97</span> String of Pearls</h3>
+        </div>
+        <div class="sale-item">
+            <img class="sale-image" alt="Watering can" src="images/watering_can.png"/>
+            <h3 class="sale-text"><span class="sale-color">$7.97</span> Watering Can</h3>
+        </div>
+        <div class="sale-item">
+            <img class="sale-image" alt="Apple Sapling" src="images/apple_tree.png"/>
+            <h3 class="sale-text"><span class="sale-color">$24.97</span> Apple Sapling</h3>
+        </div>
+        <div class="sale-item">
+            <img class="sale-image" alt="Aloe plant" src="images/aloe_plant.png"/>
+            <h3 class="sale-text"><span class="sale-color">$4.97</span> Aloe Vera</h3>
+        </div>
+    </section>
+
+    <h2 class="section-title">Categories</h2>
+    <section class="categories">
+        <div class="category">
+            <img alt="Trees" src="images/maple_tree.png">
+            <h3>Trees</h3>
+        </div>
+        <div class="category">
+            <img alt="Plants" src="images/spider_plant.png">
+            <h3>Plants</h3>
+        </div>
+        <div class="category">
+            <img alt="Tools" src="images/watering_can.png">
+            <h3>Tools</h3>
+        </div>
+        <div class="category">
+            <img alt="Sale" src="images/bird_house.png">
+            <h3>Sale</h3>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <section class="follow-us">
+        <div class="newsletter">
+            <label for="email">Subscribe to our newsletter!</label>
+            <input type="email" id="email" name="email" placeholder="Email" autocomplete="off"/>
+            <input type="submit" value="Subscribe"/>
+        </div>
+        <div class="socials">
+            <i class="fa-brands fa-instagram" style="font-size: 1.5rem;"></i>
+            <i class="fa-brands fa-square-facebook" style="font-size: 1.5rem;"></i>
+        </div>
+    </section>
+    <section class="footer-links">
+        <div class="footer-links-left">
+            <ul>
+                <li><a>Home</a></li>
+                <li><a>About Us</a></li>
+                <li><a>Contact Us</a></li>
+            </ul>
+        </div>
+        <div class="footer-links-right">
+            <ul>
+                <li><a>Testimonials</a></li>
+                <li><a>Gallery</a></li>
+                <li><a>Terms and Conditions</a></li>
+            </ul>
+        </div>
+    </section>
+</footer>
+
+</body>
+
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Bloom Valley Nursery - Home</title>
+    <link href="images/favicon.ico" rel="icon" type="image/x-icon"/>
+    <link href="https://fonts.googleapis.com" rel="preconnect"/>
+    <link crossorigin href="https://fonts.gstatic.com" rel="preconnect"/>
+    <link
+            href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;700&display=swap"
+            rel="stylesheet"
+    />
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1" name="viewport"/>
+    <link href="styles.css" rel="stylesheet"/>
+    <script crossorigin="anonymous" src="https://kit.fontawesome.com/ffa933ebc5.js"></script>
+    <script src="script.js" defer></script>
+</head>
+
+<script src="script.js"></script>
+
+<body>
+<nav>
+    <ul class="sidebar" aria-hidden="true">
+        <li>
+            <button type="button" onclick="hideSidebar()" aria-label="close menu">
+                <i class="fa-solid fa-x"></i>
+            </button>
+        </li>
+        <li><a href="plants.html">Plants</a></li>
+        <li><a href="tools.html">Tools</a></li>
+        <li><a href="sale.html">Sale</a></li>
+        <li><a href="about.html">About</a></li>
+    </ul>
+    <ul>
+        <li>
+            <a href="index.html"
+            ><img
+                    id="logo"
+                    src="images/logo.png"
+                    alt="Bloom Valley Nursery logo"
+                    width="45px"
+            /></a>
+        </li>
+        <li class="hideOnMobile"><a href="plants.html">Plants</a></li>
+        <li class="hideOnMobile"><a href="tools.html">Tools</a></li>
+        <li class="hideOnMobile"><a href="sale.html">Sale</a></li>
+        <li class="hideOnMobile"><a href="about.html">About</a></li>
+        <li class="menu-button">
+            <button type="button" onclick="showSidebar()" aria-label="open menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </li>
+    </ul>
+</nav>
+
+</body>
+</html>

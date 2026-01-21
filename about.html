@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Bloom Valley Nursery - Home</title>
+    <link href="images/favicon.ico" rel="icon" type="image/x-icon"/>
+    <link href="https://fonts.googleapis.com" rel="preconnect"/>
+    <link crossorigin href="https://fonts.gstatic.com" rel="preconnect"/>
+    <link
+            href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;700&display=swap"
+            rel="stylesheet"
+    />
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1" name="viewport"/>
+    <link href="styles.css" rel="stylesheet"/>
+    <script crossorigin="anonymous" src="https://kit.fontawesome.com/ffa933ebc5.js"></script>
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+<nav>
+    <ul aria-hidden="true" class="sidebar">
+        <li>
+            <button aria-label="close menu" onclick="hideSidebar()" type="button">
+                <i class="fa-solid fa-x"></i>
+            </button>
+        </li>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="plants.html">Plants</a></li>
+        <li><a href="tools.html">Tools</a></li>
+        <li><a href="sale.html">Sale</a></li>
+        <li><a href="about.html">About</a></li>
+    </ul>
+    <ul>
+        <li>
+            <a href="index.html"
+            ><img
+                    alt="Bloom Valley Nursery logo"
+                    id="logo"
+                    src="images/logo.png"
+                    width="45px"
+            /></a>
+        </li>
+        <li class="hideOnMobile"><a href="plants.html">Plants</a></li>
+        <li class="hideOnMobile"><a href="tools.html">Tools</a></li>
+        <li class="hideOnMobile"><a href="sale.html">Sale</a></li>
+        <li class="hideOnMobile"><a href="about.html">About</a></li>
+        <li class="menu-button">
+            <button aria-label="open menu" onclick="showSidebar()" type="button">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </li>
+    </ul>
+</nav>
+
+<main>
+    <h1 class="page-title">About Us</h1>
+    <div class="bio">
+        <img alt="Business Owners" src="images/about_us.jpg"/>
+        <h2>Our Story</h2>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec auctor, libero vitae tincidunt tincidunt, libero justo tincidunt libero, quis malesuada diam justo vitae velit. Donec euismod, libero vitae tincidunt tincidunt, libero justo tincidunt libero, quis malesuada diam justo vitae velit. Donec euismod, libero vitae tincidunt tincidunt, libero justo tincidunt libero, quis malesuada diam justo vitae velit. Donec euismod, libero vitae tincidunt tincidunt, libero justo tincidunt libero, quis malesuada diam justo vitae velit.</p>
+    </div>
+
+    <div class="about-us-gallery">
+        <div class="column">
+            <img alt="Cacti" src="images/about_us_gallery_1.jpg" style="width:100%"/>
+            <img alt="Flowers" src="images/about_us_gallery_2.jpg" style="width:100%"/>
+            <img alt="Cacti" src="images/about_us_gallery_4.jpg" style="width:100%"/>
+            <img alt="Flowers" src="images/about_us_gallery_5.jpg" style="width:100%"/>
+
+        </div>
+        <div class="column">
+            <img alt="Flowers" src="images/about_us_gallery_3.jpg" style="width:100%"/>
+            <img alt="Cacti" src="images/about_us_gallery_1.jpg" style="width:100%"/>
+            <img alt="Flowers" src="images/about_us_gallery_3.jpg" style="width:100%"/>
+            <img alt="Flowers" src="images/about_us_gallery_4.jpg" style="width:100%"/>
+        </div>
+        <div class="column">
+            <img alt="Flowers" src="images/about_us_gallery_5.jpg" style="width:100%"/>
+            <img alt="Cacti" src="images/about_us_gallery_4.jpg" style="width:100%"/>
+            <img alt="Flowers" src="images/about_us_gallery_2.jpg" style="width:100%"/>
+            <img alt="Cacti" src="images/about_us_gallery_1.jpg" style="width:100%"/>
+        </div>
+        <div class="column">
+            <img alt="Flowers" src="images/about_us_gallery_4.jpg" style="width:100%"/>
+            <img alt="Cacti" src="images/about_us_gallery_2.jpg" style="width:100%"/>
+            <img alt="Flowers" src="images/about_us_gallery_3.jpg" style="width:100%"/>
+            <img alt="Cacti" src="images/about_us_gallery_4.jpg" style="width:100%"/>
+
+        </div>
+    </div>
+
+    <section class="contact-us">
+        <h2>Contact Us</h2>
+        <form action="" method="POST" id="contact_us_form">
+            <div class="contact-us-info">
+                <fieldset>
+                    <legend>Personal Information:</legend>
+                    <label>First Name: <input type="text" name="f_name" /> </label><br />
+                    <label>Last Name: <input type="text" name="l_name" required /> </label
+                    ><br />
+                    <label>Phone: <input type="tel" name="phone" /> </label><br />
+                    <label
+                    >Email:
+                        <input type="email" name="email" required />
+                    </label>
+                </fieldset>
+            </div>
+
+            <div class="contact-us-comments">
+                <label
+                >How many days per week do you visit the shop?:
+                    <input
+                            type="number"
+                            name="frequency"
+                            min="0"
+                            max="7"
+                            required
+                    /> </label
+                ><br />
+
+                <label
+                >Reason for communication:
+                    <select name="common_type">
+                        <optgroup label="Feedback">
+                            <option value="comment">Comment</option>
+                            <option value="compliment">Compliment</option>
+                            <option value="complaint">Complaint</option>
+                        </optgroup>
+                        <optgroup label="Request">
+                            <option value="catering">Catering</option>
+                            <option value="suggestion">Suggestion</option>
+                        </optgroup>
+                    </select> </label
+                ><br />
+                <label
+                >Comments: <br />
+                    <textarea
+                            name="comment"
+                            rows="30"
+                            cols="7"
+                            required
+                    ></textarea></label
+                ><br />
+                <input type="submit" value="Submit" />
+                <input type="reset" value="Clear" />
+            </div>
+        </form>
+    </section>
+</main>
+
+<footer>
+    <section class="follow-us">
+        <div class="newsletter">
+            <label for="email">Subscribe to our newsletter!</label>
+            <input type="email" id="email" name="email" placeholder="Email" autocomplete="off"/>
+            <input type="submit" value="Subscribe"/>
+        </div>
+        <div class="socials">
+            <i class="fa-brands fa-instagram" style="font-size: 1.5rem;"></i>
+            <i class="fa-brands fa-square-facebook" style="font-size: 1.5rem;"></i>
+        </div>
+    </section>
+    <section class="footer-links">
+        <div class="footer-links-left">
+            <ul>
+                <li><a>Home</a></li>
+                <li><a>About Us</a></li>
+                <li><a>Contact Us</a></li>
+            </ul>
+        </div>
+        <div class="footer-links-right">
+            <ul>
+                <li><a>Testimonials</a></li>
+                <li><a>Gallery</a></li>
+                <li><a>Terms and Conditions</a></li>
+            </ul>
+        </div>
+    </section>
+</footer>
+
+</body>
+
+</html>
